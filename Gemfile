@@ -5,7 +5,7 @@ ruby '>= 3.0'
 gem 'base64', '~> 0.3'
 gem 'bigdecimal', '~> 4.0'
 gem 'csv', '~> 3.3'
-gem 'addressable', '~> 2.9', '>= 2.9.1'
+gem 'addressable', '~> 2.10'
 gem 'jekyll', '~> 3.9.3'
 gem 'jekyll-paginate', '~> 1.1'
 # GHSA-xfg6-hjrc-hpv is fixed in jekyll-redirect-from 0.17.0.
